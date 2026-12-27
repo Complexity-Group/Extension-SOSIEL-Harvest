@@ -1,6 +1,6 @@
 # Extension-SOSIEL-Harvest
 
-**Live page:** https://complexity-group.github.io/Extension-SOSIEL-Harvest/
+**Live page:** https://complexity-group.github.io/model-sosiel-harvest-extension/
 
 Changes to this extension are governed by the [**Repository Rules**](https://sites.google.com/site/landismodel/developers) from the Technical Advisory Committee.
 

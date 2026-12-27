@@ -6,8 +6,8 @@ authors:
   - name: "Complexity Group"
 version: 1.2.0
 license: GPL-3.0-only
-url: "https://complexity-group.github.io/Extension-SOSIEL-Harvest/"
-repository-code: "https://github.com/Complexity-Group/Extension-SOSIEL-Harvest"
+url: "https://complexity-group.github.io/model-sosiel-harvest-extension/"
+repository-code: "https://github.com/Complexity-Group/model-sosiel-harvest-extension"
 preferred-citation:
   type: article
   title: "The SOSIEL Platform: Knowledge-based, cognitive, and multi-agent"
