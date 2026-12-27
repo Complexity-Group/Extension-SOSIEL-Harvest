@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the articles listed on its page: the SOSIEL algorithm for any mode and, for Mode 2, also the extension and Biomass Harvest."
+type: software
+title: "SOSIEL Harvest Extension"
+authors:
+  - name: "Complexity Group"
+version: 1.2.0
+license: LGPL-3.0-or-later
+url: "https://complexity-group.github.io/Extension-SOSIEL-Harvest/"
+repository-code: "https://github.com/Complexity-Group/Extension-SOSIEL-Harvest"
+preferred-citation:
+  type: article
+  title: "The SOSIEL Platform: Knowledge-based, cognitive, and multi-agent"
+  authors:
+    - family-names: "Sotnik"
+      given-names: "Garry"
+  journal: "Biologically Inspired Cognitive Architectures"
+  volume: 26
+  start: 103
+  end: 117
+  year: 2018
+  doi: 10.1016/j.bica.2018.09.001
