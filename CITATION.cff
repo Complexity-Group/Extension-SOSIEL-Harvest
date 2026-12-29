@@ -6,7 +6,7 @@ authors:
   - name: "Complexity Group"
 version: 1.2.0
 license: GPL-3.0-only
-url: "https://complexity-group.github.io/model-sosiel-harvest-extension/"
+url: "https://www.complexitygroup.org/model-sosiel-harvest-extension/"
 repository-code: "https://github.com/Complexity-Group/model-sosiel-harvest-extension"
 preferred-citation:
   type: article
